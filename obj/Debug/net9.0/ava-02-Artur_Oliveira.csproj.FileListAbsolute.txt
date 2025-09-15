@@ -1,0 +1,15 @@
+C:\Users\artur\OneDrive\Documentos\GitHub\ava-02-Artur_Oliveira\bin\Debug\net9.0\ava-02-Artur_Oliveira.exe
+C:\Users\artur\OneDrive\Documentos\GitHub\ava-02-Artur_Oliveira\bin\Debug\net9.0\ava-02-Artur_Oliveira.deps.json
+C:\Users\artur\OneDrive\Documentos\GitHub\ava-02-Artur_Oliveira\bin\Debug\net9.0\ava-02-Artur_Oliveira.runtimeconfig.json
+C:\Users\artur\OneDrive\Documentos\GitHub\ava-02-Artur_Oliveira\bin\Debug\net9.0\ava-02-Artur_Oliveira.dll
+C:\Users\artur\OneDrive\Documentos\GitHub\ava-02-Artur_Oliveira\bin\Debug\net9.0\ava-02-Artur_Oliveira.pdb
+C:\Users\artur\OneDrive\Documentos\GitHub\ava-02-Artur_Oliveira\obj\Debug\net9.0\ava-02-Artur_Oliveira.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\artur\OneDrive\Documentos\GitHub\ava-02-Artur_Oliveira\obj\Debug\net9.0\ava-02-Artur_Oliveira.AssemblyInfoInputs.cache
+C:\Users\artur\OneDrive\Documentos\GitHub\ava-02-Artur_Oliveira\obj\Debug\net9.0\ava-02-Artur_Oliveira.AssemblyInfo.cs
+C:\Users\artur\OneDrive\Documentos\GitHub\ava-02-Artur_Oliveira\obj\Debug\net9.0\ava-02-Artur_Oliveira.csproj.CoreCompileInputs.cache
+C:\Users\artur\OneDrive\Documentos\GitHub\ava-02-Artur_Oliveira\obj\Debug\net9.0\ava-02-Artur_Oliveira.sourcelink.json
+C:\Users\artur\OneDrive\Documentos\GitHub\ava-02-Artur_Oliveira\obj\Debug\net9.0\ava-02-Artur_Oliveira.dll
+C:\Users\artur\OneDrive\Documentos\GitHub\ava-02-Artur_Oliveira\obj\Debug\net9.0\refint\ava-02-Artur_Oliveira.dll
+C:\Users\artur\OneDrive\Documentos\GitHub\ava-02-Artur_Oliveira\obj\Debug\net9.0\ava-02-Artur_Oliveira.pdb
+C:\Users\artur\OneDrive\Documentos\GitHub\ava-02-Artur_Oliveira\obj\Debug\net9.0\ava-02-Artur_Oliveira.genruntimeconfig.cache
+C:\Users\artur\OneDrive\Documentos\GitHub\ava-02-Artur_Oliveira\obj\Debug\net9.0\ref\ava-02-Artur_Oliveira.dll
