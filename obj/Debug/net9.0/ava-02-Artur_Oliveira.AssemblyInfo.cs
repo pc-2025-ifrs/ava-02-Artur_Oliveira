@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ava-02-Artur_Oliveira")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+901bfd8bc94119131f481a27ee0358404cfa4df9")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1df983cd1dce214be34c8926eac312f95f164d79")]
 [assembly: System.Reflection.AssemblyProductAttribute("ava-02-Artur_Oliveira")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ava-02-Artur_Oliveira")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
